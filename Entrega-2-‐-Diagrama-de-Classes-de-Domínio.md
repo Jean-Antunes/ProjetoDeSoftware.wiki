@@ -3,16 +3,16 @@
 # 🧠 Diagrama de Classes
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/83b37ada-910f-47dd-8f51-1813aaf6733b" width="700"/>
+  <img src="https://github.com/user-attachments/assets/dc4b3715-4e55-486a-ba57-7223da86eb9b" width="700"/>
 </p>
 
 ---
 
 ## 📌 Descrição
 
-O diagrama de classes representa a estrutura do sistema de assinatura de feira, modelando as principais entidades do domínio e suas relações.
+O diagrama de classes representa a estrutura do sistema de assinatura de feira, evidenciando as principais entidades do domínio e seus relacionamentos.
 
-As classes foram definidas com base no fluxo do sistema, abrangendo desde a autenticação do usuário até a finalização da assinatura.
+O modelo foi simplificado em relação à versão inicial, removendo classes desnecessárias e focando nas entidades centrais do sistema.
 
 ---
 
@@ -29,41 +29,33 @@ As classes foram definidas com base no fluxo do sistema, abrangendo desde a aute
 - Cidade: string  
 - CEP: string  
 
-### 📋 PlanoAssinatura
-- Nome: string  
-- Descricao: string  
-- Valor: Double  
-
-### 📦 PlanoItem
-- QuantidadeMaxima: int  
-
-### 🧾 Assinatura
+### 📋 Assinatura
 - Status: string  
 - DataCriacao: Date  
-- ValorTotal: Double  
+- NumeroProtocolo: string  
 
-### 🧺 Cesta
+### PlanoAssinatura
+- nome: string
+- descricao: string
+- valorMensal: Double
+- qtdMaxFruta: int
+- qtdMaxLegume: int
+-qtdMaxVerdura: int 
+
+### 📦 Cesta
 - Semana: string  
 - Status: string  
 - Total: Double  
 
 ### 🧾 ItemCesta
 - Quantidade: int  
-- Subtotal: Double  
 
 ### 🥦 Produto
 - Nome: string  
 - PrecoUnitario: Double  
 - Descricao: string  
-
-### 🍎 Fruta (Especialização)
-- Variedade: string  
-
-### 🥕 Legume (Especialização)
-- Variedade: string  
-
-### 🥬 Verdura (Especialização)
-- Variedade: string  
+- Unidade: string
+- Categoria: string
 
 ### 💳 Pagamento
 - Status: string  
@@ -74,20 +66,13 @@ As classes foram definidas com base no fluxo do sistema, abrangendo desde a aute
 - Numero: string  
 - Validade: string  
 - Titular: string  
-- CVV: string  
+- CVV: string
+- Bandeira: string  
 
-### 🏦 OperadoraCartaoCredito *(Classe Externa)*
-- Nome: string  
-- CodigoOperadora: string  
-
-### 📱 CodigoConfirmacao
+### 📡 CodigoConfirmacao
 - Codigo: string  
 - DataExpiracao: Date  
 - Valido: boolean  
-
-### 📡 ServicoSMS *(Classe Externa)*
-- ApiKey: string  
-- NomeProvedor: string  
 
 ### 🔢 Protocolo
 - Numero: string  
@@ -98,21 +83,19 @@ As classes foram definidas com base no fluxo do sistema, abrangendo desde a aute
 
 ## 🎯 Objetivo
 
-O diagrama tem como objetivo:
-
-- Representar a organização estrutural do sistema  
-- Definir claramente as responsabilidades de cada classe  
-- Demonstrar os relacionamentos entre os elementos do domínio  
-- Servir como base para a implementação do sistema  
+- Representar a estrutura do sistema  
+- Definir responsabilidades das classes  
+- Demonstrar relações entre os elementos  
+- Servir como base para implementação  
 
 ---
 
 ## 🧠 Observações
 
-- As classes **Fruta, Legume e Verdura** são especializações da classe Produto  
-- A classe **ItemCesta** permite representar a quantidade de cada produto na cesta  
-- As classes **ServicoSMS** e **OperadoraCartaoCredito** representam integrações externas  
-- A classe **Protocolo** é responsável por identificar e registrar a finalização da assinatura  
+- Produto é uma classe genérica com especializações (Fruta, Legume e Verdura)  
+- Cesta é composta por vários ItemCesta  
+- ItemCesta representa a relação entre Produto e Cesta  
+- Pagamento está associado à finalização da assinatura  
+- O modelo foi simplificado para melhorar clareza e organização  
 
 ---
-
