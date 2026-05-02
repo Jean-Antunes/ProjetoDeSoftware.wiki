@@ -131,28 +131,29 @@ Exibição de:
 
 # 🧠 Modelo de Domínio
 
-## 📊 Lista de Classes Candidatas
+## 📊 Lista de Classes Candidatas (Atualizada)
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/dc0ecf6c-5e7c-458f-a9c5-3785ae4430dc" width="300"/>
-</p>
+A partir da evolução do projeto, o modelo foi refinado, mantendo apenas as classes essenciais para o domínio do sistema.
 
-As classes foram identificadas a partir dos elementos do domínio, incluindo:
+As principais classes candidatas consideradas foram:
 
 - Assinante  
+- Endereco  
 - Assinatura  
-- Plano  
 - Cesta  
-- ItemCesta
-- Produto 
-  - Fruta
-  - Legumes
-  - Verdura
+- ItemCesta  
+- Produto  
+- PlanoAssinatura 
 - Pagamento  
-- Endereço  
-- Protocolo   
-- CartaoCredito
-- OperadoraCartao
+- CartaoCredito  
+- CodigoConfirmacao  
+- Protocolo  
+
+---
+
+## 🧠 Observação
+
+Durante a modelagem, algumas classes foram removidas por não agregarem valor direto ao domínio, tornando o diagrama mais simples, claro e consistente.
 
 
 ---
