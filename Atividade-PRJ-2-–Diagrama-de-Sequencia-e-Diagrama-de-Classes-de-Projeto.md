@@ -5,8 +5,9 @@
 ## 🧠 Diagrama de Sequência
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/aca2f1f4-edf8-4850-a594-2f858c2fa4fb" width="700"/>
+  <img src="https://github.com/user-attachments/assets/4c4ec424-85d8-4a44-8023-97d8a1aa76f9" width="700"/>
 </p>
+
 
 
 
@@ -30,10 +31,11 @@ Ele demonstra:
 ## 🏗️ Diagrama de Classes de Projeto
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/471c3d98-05cf-48b5-bf9a-576fb2041129" width="700"/>
+  <img src="https://github.com/user-attachments/assets/2b1c056f-994f-42ae-a117-5624936a6f80" width="700"/>
 </p>
 
 ---
+
 
 
 ## 📌 Descrição
