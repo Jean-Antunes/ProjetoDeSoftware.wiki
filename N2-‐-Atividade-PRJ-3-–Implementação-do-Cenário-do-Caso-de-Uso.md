@@ -11,3 +11,8 @@ Clique na imagem abaixo para assistir ao vídeo no YouTube:
 ## 🔗 Link direto
 
 👉 https://youtu.be/xwg8oN7k4wU
+
+---
+
+## link para vídeo mostrando mudanças nas atividades com base no feedback 
+https://youtu.be/_GmEfj87XKQ
