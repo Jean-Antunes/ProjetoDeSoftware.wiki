@@ -4,10 +4,10 @@
 
 Clique na imagem abaixo para assistir ao vídeo no YouTube:
 
-[![Assista ao vídeo](https://img.youtube.com/vi/cBR5QX8GYio/maxresdefault.jpg)](https://youtu.be/cBR5QX8GYio)
+[![Assista ao vídeo](https://img.youtube.com/vi/cBR5QX8GYio/maxresdefault.jpg)](https://youtu.be/xwg8oN7k4wU)
 
 ---
 
 ## 🔗 Link direto
 
-👉 https://youtu.be/cBR5QX8GYio
+👉 https://youtu.be/xwg8oN7k4wU
